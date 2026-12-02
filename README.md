@@ -20,6 +20,10 @@ Then visit `http://localhost:8000`.
 - `assets/favicon.svg` — browser icon
 - `assets/og-cover.svg` — social sharing graphic
 
+## Brand handbook alignment
+
+Website messaging, mission, vision, values, company profile, service list, logo-construction description and contact information follow the Nano Studio Brand Guide Handbook. The published service categories are Brand Identity, Website Development, Search Engine Optimization, AI Automations, Graphics Designing and Long Video Clipping.
+
 ## Design system
 
 - White: `#FFFFFF` — 60%
