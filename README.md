@@ -22,9 +22,10 @@ Then visit `http://localhost:8000`.
 
 ## Design system
 
-- Steel Grey: `#64717E`
-- Midnight Graphite: `#121820`
-- Electric Lime: `#A6E85F`
+- White: `#FFFFFF` — 60%
+- Black: `#000000` — 30%
+- Orange: `#FF6B00` — 10%
+- Neutral Grey: `#737373` — supporting neutral
 
 ## Before launch
 
