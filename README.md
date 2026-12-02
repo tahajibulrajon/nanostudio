@@ -24,8 +24,7 @@ Then visit `http://localhost:8000`.
 
 - White: `#FFFFFF` — 60%
 - Black: `#000000` — 30%
-- Orange: `#FF6B00` — 10%
-- Neutral Grey: `#737373` — supporting neutral
+- Grey: `#737373` — 10% accent
 
 ## Before launch
 
